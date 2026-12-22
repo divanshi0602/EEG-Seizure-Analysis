@@ -1,0 +1,47 @@
+{
+    "configuration": "window_5s_overlap_0_edge_10s",
+    "total_windows": 8063,
+    "binary_windows": 8052,
+    "mixed_windows": 11,
+    "time_domain_features": 234,
+    "frequency_domain_features": 288,
+    "total_features": 522,
+    "X_shape": [
+        8052,
+        522
+    ],
+    "y_shape": [
+        8052
+    ],
+    "number_of_subject_groups": 2,
+    "seizure_positive_subjects": 2,
+    "nonseizure_subjects": 2,
+    "nonseizure_windows": 8002,
+    "seizure_windows": 50,
+    "imbalance_ratio": 160.04,
+    "missing_values": 0,
+    "infinite_values": 0,
+    "constant_features": 0,
+    "duplicate_feature_columns": 18,
+    "duplicate_feature_rows": 0,
+    "conflicting_feature_rows": 0,
+    "correlation_threshold": 0.95,
+    "high_correlation_pairs": 442,
+    "quality_flagged_windows": 0,
+    "quality_flag_files": [
+        "time_domain_quality_flags.csv",
+        "frequency_domain_quality_flags.csv"
+    ],
+    "feature_scaling_applied": false,
+    "feature_selection_applied": false,
+    "class_balancing_applied": false,
+    "patient_split_applied": false,
+    "correlation_scope": "Exploratory full binary dataset",
+    "patient_independent_training_ready": false,
+    "readiness_blockers": [
+        "Insufficient independent subjects for train-validation-test splitting.",
+        "Insufficient seizure-positive subjects for three patient-independent splits.",
+        "Insufficient subjects containing non-seizure windows."
+    ],
+    "processing_time_seconds": 11.471104600001127
+}

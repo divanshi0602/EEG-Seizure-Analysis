@@ -1,0 +1,9 @@
+{
+    "window_seconds": 5,
+    "overlap_percent": 0,
+    "edge_margin_seconds": 10,
+    "expected_channels": 18,
+    "sampling_frequency": 256,
+    "total_windows": 1432,
+    "interval_convention": "start_inclusive_end_exclusive"
+}

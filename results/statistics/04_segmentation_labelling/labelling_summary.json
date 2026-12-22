@@ -1,0 +1,18 @@
+{
+    "configuration": "window_5s_overlap_0_edge_10s",
+    "baseline_strategy": "strict",
+    "custom_threshold": 0.75,
+    "total_windows": 92260,
+    "nonseizure_windows": 91722,
+    "seizure_windows": 477,
+    "mixed_windows": 61,
+    "binary_windows": 92199,
+    "imbalance_ratio": 192.28930817610063,
+    "majority_baseline_accuracy": 0.9948264080955325,
+    "illustrative_class_weights": {
+        "0": 0.5026002485772225,
+        "1": 96.64465408805032
+    },
+    "class_weights_for_training": false,
+    "interval_convention": "start_inclusive_end_exclusive"
+}

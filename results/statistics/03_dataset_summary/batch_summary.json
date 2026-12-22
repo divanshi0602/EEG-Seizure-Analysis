@@ -1,0 +1,37 @@
+{
+    "configuration": "window_5s_overlap_0_edge_10s",
+    "pilot_patients": [
+        "chb01",
+        "chb02"
+    ],
+    "selected_recordings": 12,
+    "compatible_recordings": 12,
+    "processed_recordings": 12,
+    "subject_groups": 2,
+    "seizure_positive_subjects": 2,
+    "nonseizure_subjects": 2,
+    "total_windows": 8063,
+    "binary_windows": 8052,
+    "mixed_windows": 11,
+    "features_per_window": 522,
+    "X_shape": [
+        8052,
+        522
+    ],
+    "y_shape": [
+        8052
+    ],
+    "nonseizure_windows": 8002,
+    "seizure_windows": 50,
+    "imbalance_ratio": 160.04,
+    "feature_scaling_applied": false,
+    "class_balancing_applied": false,
+    "patient_split_applied": false,
+    "execution_time_seconds": 117.98761410004226,
+    "warnings": [
+        "Insufficient independent patients for three-way patient splitting.",
+        "Insufficient seizure-positive patients for three-way patient splitting.",
+        "Insufficient patients with negative windows.",
+        "This is a pilot run, not the complete dataset."
+    ]
+}

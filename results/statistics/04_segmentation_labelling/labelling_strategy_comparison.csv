@@ -1,0 +1,5 @@
+Strategy,Nonseizure_Windows,Seizure_Windows,Excluded_Windows,Binary_Windows,Imbalance_Ratio
+Strict,91722,477,61,92199,192.28930817610063
+Any Overlap,91722,538,0,92260,170.48698884758363
+Majority,91753,507,0,92260,180.9723865877712
+Threshold 0.75,91771,489,0,92260,187.67075664621677

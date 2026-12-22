@@ -1,0 +1,68 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Raw EEG recordings
+*.edf
+*.EDF
+
+# Generated numerical arrays
+*.npy
+*.npz
+
+# Dataset directories
+/data/*
+!/data/README.md
+
+# Batch processing workspace
+batch_workspace/
+batch_workspace_archive_*/
+
+# Generated feature datasets
+combined_features_all.csv
+combined_features_binary.csv
+combined_features_mixed.csv
+time_domain_features.csv
+time_domain_binary.csv
+time_domain_mixed.csv
+frequency_domain_features.csv
+frequency_domain_binary.csv
+frequency_domain_mixed.csv
+
+# Segmentation and labelling datasets
+window_index.csv
+labelled_windows.csv
+binary_windows.csv
+mixed_windows.csv
+
+# Temporary files
+*.tmp
+*.part
+*.log
+~$*
+
+# Machine learning artifacts
+*.joblib
+*.pkl
+
+# Environment variables
+.env
+# Exclude generated experimental results
+/results/*
+!/results/figures/
+!/results/statistics/

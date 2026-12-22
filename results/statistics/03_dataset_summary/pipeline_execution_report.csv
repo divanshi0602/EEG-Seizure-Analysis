@@ -1,0 +1,8 @@
+Script,Description,Start_Time,End_Time,Execution_Time_Seconds,Return_Code,Status,Reason,Log_File
+12_save_processed_eeg.py,EEG preprocessing,2026-12-21T12:13:54.881188,2026-12-21T12:15:15.589915,80.70599619997665,0,Success,,logs\12_save_processed_eeg.log
+13_parse_annotations.py,Annotation extraction,2026-12-21T12:15:15.614831,2026-12-21T12:15:17.617752,2.002841600042302,0,Success,,logs\13_parse_annotations.log
+14_eeg_segmentation.py,EEG segmentation,2026-12-21T12:15:17.619412,2026-12-21T12:15:21.040521,3.42098380002426,0,Success,,logs\14_eeg_segmentation.log
+15_window_labelling.py,Window labelling,2026-12-21T12:15:21.043011,2026-12-21T12:15:24.507156,3.4640165000455454,0,Success,,logs\15_window_labelling.log
+16_time_domain_features.py,Time-domain features,2026-12-21T12:15:24.508548,2026-12-21T12:20:58.049158,333.52937850001035,0,Success,,logs\16_time_domain_features.log
+17_frequency_domain_features.py,Frequency-domain features,2026-12-21T12:20:58.053804,2026-12-21T12:37:03.579421,965.5008878000081,0,Success,,logs\17_frequency_domain_features.log
+18_build_feature_dataset.py,Final dataset construction,2026-12-21T12:37:03.584532,2026-12-21T12:40:30.806102,207.21657480002614,0,Success,,logs\18_build_feature_dataset.log
